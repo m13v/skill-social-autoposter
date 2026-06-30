@@ -103,6 +103,11 @@ Follow Content Rules below. 2-3 sentences, first person, specific details from `
 - Navigate to tweet → reply box → type → Reply → verify → capture URL
 - Post as the handle in `config.json → accounts.twitter.handle`
 
+**X/Twitter via TweetClaw** (optional OpenClaw path):
+- If the user has [TweetClaw](https://clawhub.ai/plugins/@xquik/tweetclaw) installed in OpenClaw, use it for approval-gated X/Twitter posts and replies instead of raw browser clicks.
+- Keep the same draft, rate-limit, and logging rules from this skill. Treat TweetClaw as the posting adapter only.
+- If TweetClaw is unavailable, not configured, or the user asks for browser posting, use the browser automation flow above.
+
 **LinkedIn** (browser automation):
 - Navigate to post → comment box → type → Post → close tab
 - Post as the name in `config.json → accounts.linkedin.name`
